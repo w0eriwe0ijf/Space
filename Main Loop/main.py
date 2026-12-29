@@ -22,6 +22,7 @@ from GuardAI import GuardBrain
 from Renderer import Renderer
 from Star import Star
 from UniverseSetup import build_universe
+from AdvancedPhysics import *
 
 from Weapons import WeaponSystem
 
